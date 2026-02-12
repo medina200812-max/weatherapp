@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard">
+        <header>
+            <div class="logo">☀️ Weather Now</div>
+        </header>
+
+        <main>
+            <section class="search-section">
+                <h2>How's the sky looking today?</h2>
+                <div class="search-bar">
+                    <div class="input-container">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="cityInput">
+                    </div>
+                    <button onclick="searchWeather()">Search</button>
+                </div>
+            </section>
+
+            <div class="main-card">
+                <div class="card-left">
+                    <h1 id="locationName">Loading...</h1>
+                    <p id="currentDate">--</p>
+                </div>
+                <div class="card-right">
+                    <i class="fas fa-sun weather-icon"></i>
+                    <span class="temp-display"><span id="temp">--</span>°</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+body {
+  background-color: #050517;
+  color: white;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.dashboard {
+  width: 90%;
+  max-width: 900px;
+  padding: 20px;
+}
+
+header {
+  padding: 20px 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 19px;
+  letter-spacing: 1px;
+}
+
+.search-section {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.search-section h2 {
+  font-size: 35px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.input-container {
+  background: #1a1a2e;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  border-radius: 12px;
+  width: 350px;
+}
+
+.input-container input {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 12px;
+  width: 100%;
+  outline: none;
+}
+
+.search-bar button {
+  background: #4e5ef3;
+  color: white;
+  border: none;
+  padding: 0 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-bar button:hover {
+  background: #3b49df;
+}
+
+.main-card {
+  background: linear-gradient(135deg, #3b49df 0%, #4facfe 100%);
+  border-radius: 25px;
+  padding: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+#locationName {
+  font-size: 35px;
+  margin: 0;
+}
+
+#currentDate {
+  opacity: 0.8;
+  margin-top: 8px;
+}
+
+.card-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.weather-icon {
+  font-size: 64px;
+  color: #ffeb3b;
+}
+
+.temp-display {
+  font-size: 96px;
+  font-weight: 700;
+}
